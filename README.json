@@ -21,7 +21,7 @@
                 "open_issues": 902,
                 "owner": "akka",
                 "repo": "akka-core",
-                "stars": 13295,
+                "stars": 13296,
                 "topics": [
                   "actor-model",
                   "akka",
@@ -48,11 +48,11 @@
                 "id": 28232663,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-28T00:23:57Z",
-                "open_issues": 667,
+                "last_commit": "2026-11-28T16:05:01Z",
+                "open_issues": 666,
                 "owner": "dotnet",
                 "repo": "orleans",
-                "stars": 10934,
+                "stars": 10933,
                 "topics": [
                   "actor-model",
                   "actors",
@@ -83,7 +83,7 @@
                 "open_issues": 5,
                 "owner": "actix",
                 "repo": "actix",
-                "stars": 9272,
+                "stars": 9274,
                 "topics": [
                   "actix",
                   "actor",
@@ -111,7 +111,7 @@
                 "open_issues": 453,
                 "owner": "akkadotnet",
                 "repo": "akka.net",
-                "stars": 5097,
+                "stars": 5096,
                 "topics": [
                   "actor",
                   "actor-model",
@@ -197,7 +197,7 @@
                 "open_issues": 4,
                 "owner": "orbit",
                 "repo": "orbit",
-                "stars": 1728,
+                "stars": 1727,
                 "topics": [
                   "actor-model",
                   "actors",
@@ -230,7 +230,7 @@
                 "open_issues": 15,
                 "owner": "jodal",
                 "repo": "pykka",
-                "stars": 1339,
+                "stars": 1338,
                 "topics": [
                   "actor-model",
                   "concurrency",
@@ -440,7 +440,7 @@
                 "language": "C#",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T20:32:34Z",
-                "open_issues": 57,
+                "open_issues": 58,
                 "owner": "microsoft",
                 "repo": "service-fabric-dotnet",
                 "stars": 276,
@@ -458,7 +458,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T11:37:25.285Z",
+    "last_updated": "2026-11-29T11:48:00.745Z",
     "original_repository_info": {
       "archived": false,
       "description": ":punch: Awesome lists of actor model resources",
