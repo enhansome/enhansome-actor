@@ -2,7 +2,7 @@
 
 This is an awesome list of actor model resources.
 
-Inspired by [awesome](https://github.com/sindresorhus/awesome) ⭐ 545,943 | 🐛 102 | 📅 2026-09-02, [awesome-dotnet](https://github.com/quozd/awesome-dotnet) ⭐ 21,747 | 🐛 241 | 📅 2026-03-26, [awesome-dotnet-core](https://github.com/thangchung/awesome-dotnet-core) ⭐ 21,471 | 🐛 236 | 🌐 C# | 📅 2026-02-27.
+Inspired by [awesome](https://github.com/sindresorhus/awesome) ⭐ 546,600 | 🐛 102 | 📅 2026-09-02, [awesome-dotnet](https://github.com/quozd/awesome-dotnet) ⭐ 21,748 | 🐛 242 | 📅 2026-03-26, [awesome-dotnet-core](https://github.com/thangchung/awesome-dotnet-core) ⭐ 21,471 | 🐛 236 | 🌐 C# | 📅 2026-02-27.
 
 Contributions are always welcome!
 
@@ -40,18 +40,18 @@ Say hi on twitter to [HerbaPeter](https://twitter.com/HerbaPeter) or [GetTechio]
 
 ### Application Frameworks
 
-* [Akka](https://github.com/akka/akka) ⭐ 13,295 | 🐛 897 | 🌐 Scala | 📅 2026-12-01 - Build highly concurrent, distributed, and resilient message-driven applications on the JVM [akka.io](https://akka.io)
-* [Microsoft Orleans](https://github.com/dotnet/orleans) ⭐ 10,935 | 🐛 669 | 🌐 C# | 📅 2026-12-01 - Orleans is a cross-platform framework for building robust, scalable distributed applications
-* [Actix](https://github.com/actix/actix) ⭐ 9,276 | 🐛 5 | 🌐 Rust | 📅 2026-12-01 - Actor framework for Rust
-* [Akka.Net](https://github.com/akkadotnet/akka.net) ⭐ 5,097 | 🐛 444 | 🌐 C# | 📅 2026-12-01 - Akka.NET is a professional-grade port of the popular Java/Scala framework Akka distributed actor framework to .NET. [getakka.net](https://getakka.net/)
-* [Quasar](https://github.com/puniverse/quasar) ⭐ 4,542 | 🐛 99 | 🌐 Java | 📅 2024-01-21 - Fibers, Channels and Actors for the JVM. [docs](http://docs.paralleluniverse.co/quasar/)
+* [Akka](https://github.com/akka/akka) ⭐ 13,294 | 🐛 897 | 🌐 Scala | 📅 2026-12-02 - Build highly concurrent, distributed, and resilient message-driven applications on the JVM [akka.io](https://akka.io)
+* [Microsoft Orleans](https://github.com/dotnet/orleans) ⭐ 10,934 | 🐛 672 | 🌐 C# | 📅 2026-12-02 - Orleans is a cross-platform framework for building robust, scalable distributed applications
+* [Actix](https://github.com/actix/actix) ⭐ 9,277 | 🐛 5 | 🌐 Rust | 📅 2026-12-01 - Actor framework for Rust
+* [Akka.Net](https://github.com/akkadotnet/akka.net) ⭐ 5,094 | 🐛 451 | 🌐 C# | 📅 2026-12-03 - Akka.NET is a professional-grade port of the popular Java/Scala framework Akka distributed actor framework to .NET. [getakka.net](https://getakka.net/)
+* [Quasar](https://github.com/puniverse/quasar) ⭐ 4,541 | 🐛 99 | 🌐 Java | 📅 2024-01-21 - Fibers, Channels and Actors for the JVM. [docs](http://docs.paralleluniverse.co/quasar/)
 * [CAF: C++ Actor Framework](https://github.com/actor-framework/actor-framework) ⭐ 3,446 | 🐛 66 | 🌐 C++ | 📅 2026-11-27 - CAF is an open source C++11 actor model implementation featuring lightweight & fast actor implementations, pattern matching for messages, network transparent messaging, and more.
-* [Orbit](https://github.com/orbit/orbit) ⭐ 1,727 | 🐛 4 | 🌐 Kotlin | 📅 2021-06-15 - Distributed systems framework for the JVM by @electronicarts. [www.orbit.cloud](http://www.orbit.cloud)
-* [Pykka](https://github.com/jodal/pykka) ⭐ 1,338 | 🐛 15 | 🌐 Python | 📅 2026-11-04 - Pykka is a Python implementation of the actor model, which makes it easier to build concurrent applications [www.pykka.org](https://www.pykka.org)
+* [Orbit](https://github.com/orbit/orbit) ⭐ 1,728 | 🐛 4 | 🌐 Kotlin | 📅 2021-06-15 - Distributed systems framework for the JVM by @electronicarts. [www.orbit.cloud](http://www.orbit.cloud)
+* [Pykka](https://github.com/jodal/pykka) ⭐ 1,338 | 🐛 15 | 🌐 Python | 📅 2026-12-01 - Pykka is a Python implementation of the actor model, which makes it easier to build concurrent applications [www.pykka.org](https://www.pykka.org)
 * [Riker](https://github.com/riker-rs/riker/) ⭐ 1,071 | 🐛 47 | 🌐 Rust | 📅 2024-01-20 - Easily build efficient, highly concurrent and resilient applications. An Actor Framework for Rust. [riker.rs](https://riker.rs)
-* [Microsoft Dapr Actors](https://github.com/dapr/docs/blob/master/concepts/actor/actor_overview.md) ⭐ 1,015 | 🐛 187 | 🌐 JavaScript | 📅 2026-11-30 - Dapr runtime provides an actor implementation which is based on Virtual Actor pattern. The Dapr actors API provides a single-threaded programming model leveraging the scalability and reliability guarantees provided by underlying platform on which Dapr is running. [Dapr](https://github.com/dapr/dapr) ⭐ 26,234 | 🐛 515 | 🌐 Go | 📅 2026-11-30
+* [Microsoft Dapr Actors](https://github.com/dapr/docs/blob/master/concepts/actor/actor_overview.md) ⭐ 1,015 | 🐛 189 | 🌐 JavaScript | 📅 2026-12-01 - Dapr runtime provides an actor implementation which is based on Virtual Actor pattern. The Dapr actors API provides a single-threaded programming model leveraging the scalability and reliability guarantees provided by underlying platform on which Dapr is running. [Dapr](https://github.com/dapr/dapr) ⭐ 26,236 | 🐛 526 | 🌐 Go | 📅 2026-12-02
 * [Comedy](https://github.com/untu/comedy) ⭐ 668 | 🐛 28 | 🌐 JavaScript | 📅 2025-09-06 - Node.js actor framework.
-* [SObjectizer](https://github.com/Stiffstream/sobjectizer) ⭐ 627 | 🐛 14 | 🌐 C++ | 📅 2026-11-30 - SObjectizer is one of a few cross-platform and OpenSource "actor frameworks" for C++. But SObjectizer supports not only Actor Model, but also Publish-Subscribe Model and CSP-like channels. The goal of SObjectizer is significant simplification of development of concurrent and multithreaded applications in C++.
+* [SObjectizer](https://github.com/Stiffstream/sobjectizer) ⭐ 627 | 🐛 13 | 🌐 C++ | 📅 2026-12-02 - SObjectizer is one of a few cross-platform and OpenSource "actor frameworks" for C++. But SObjectizer supports not only Actor Model, but also Publish-Subscribe Model and CSP-like channels. The goal of SObjectizer is significant simplification of development of concurrent and multithreaded applications in C++.
 * [Orleankka](https://github.com/OrleansContrib/Orleankka) ⭐ 506 | 🐛 3 | 🌐 C# | 📅 2025-12-15 - Orleankka is a functional extension for Microsoft Orleans framework. It provides a message-based API similar to Akka/ProtoActor, carefully layered on top of the Orleans (that's what in a name). Orleankka is an excellent choice for use-cases which can benefit from composable, uniform communication interface, such as CQRS, event-sourcing, FSM, etc.
 * [Rotor](https://github.com/basiliscos/cpp-rotor) ⭐ 393 | 🐛 2 | 🌐 C++ | 📅 2026-05-18 - Event loop friendly C++ actor micro-framework
 * [Microsoft Service Fabric Reliable Actors](https://github.com/microsoft/service-fabric-services-and-actors-dotnet) ⭐ 276 | 🐛 58 | 🌐 C# | 📅 2026-12-01 - Reliable Actors is a Service Fabric application framework based on the Virtual Actor pattern. The Reliable Actors API provides a single-threaded programming model built on the scalability and reliability guarantees provided by Service Fabric. [Docs](https://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-reliable-actors-introduction), [Service Fabric](https://docs.microsoft.com/en-us/azure/service-fabric/service-fabric-reliable-actors-introduction)
@@ -97,4 +97,4 @@ Say hi on twitter to [HerbaPeter](https://twitter.com/HerbaPeter) or [GetTechio]
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
